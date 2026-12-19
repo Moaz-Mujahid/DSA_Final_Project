@@ -1,12 +1,56 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\moazm\\Desktop\\Assignment1\\DSA_Final_Project\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C61BADD4-83EE-44E5-88F6-812534D68AAA}|DSA_Final_Project\\DSA_Final_Project.vcxproj|C:\\Users\\moazm\\Desktop\\Assignment1\\DSA_Final_Project\\DSA_Final_Project\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C61BADD4-83EE-44E5-88F6-812534D68AAA}|DSA_Final_Project\\DSA_Final_Project.vcxproj|solutionrelative:DSA_Final_Project\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C61BADD4-83EE-44E5-88F6-812534D68AAA}|DSA_Final_Project\\DSA_Final_Project.vcxproj|C:\\Users\\moazm\\Desktop\\Assignment1\\DSA_Final_Project\\DSA_Final_Project\\sample.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C61BADD4-83EE-44E5-88F6-812534D68AAA}|DSA_Final_Project\\DSA_Final_Project.vcxproj|solutionrelative:DSA_Final_Project\\sample.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "sample.txt",
+              "DocumentMoniker": "C:\\Users\\moazm\\Desktop\\Assignment1\\DSA_Final_Project\\DSA_Final_Project\\sample.txt",
+              "RelativeDocumentMoniker": "DSA_Final_Project\\sample.txt",
+              "ToolTip": "C:\\Users\\moazm\\Desktop\\Assignment1\\DSA_Final_Project\\DSA_Final_Project\\sample.txt",
+              "RelativeToolTip": "DSA_Final_Project\\sample.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-18T06:57:05.691Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\moazm\\Desktop\\Assignment1\\DSA_Final_Project\\DSA_Final_Project\\main.cpp",
+              "RelativeDocumentMoniker": "DSA_Final_Project\\main.cpp",
+              "ToolTip": "C:\\Users\\moazm\\Desktop\\Assignment1\\DSA_Final_Project\\DSA_Final_Project\\main.cpp",
+              "RelativeToolTip": "DSA_Final_Project\\main.cpp",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAAIQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-17T17:11:16.822Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
