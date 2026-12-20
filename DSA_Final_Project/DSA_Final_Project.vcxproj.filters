@@ -20,12 +20,10 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <None Include=".gitignore">
-      <Filter>Source Files</Filter>
-    </None>
-  </ItemGroup>
-  <ItemGroup>
     <Text Include="sample.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+    <Text Include="swf.txt">
       <Filter>Resource Files</Filter>
     </Text>
   </ItemGroup>
